@@ -1,5 +1,5 @@
 pip install matplotlib 
-import matplotlib.py as plt
+import matplotlib.pyplot as plt
 
 sweet = [ gulab jamun, motichur, kaju katli ]
 sales = [ 23, 56,12]
