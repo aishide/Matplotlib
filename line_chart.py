@@ -1,7 +1,7 @@
 pip install matplotlib 
 import matplotlib.pyplot as plt
 
-sweet = [ gulab jamun, motichur, kaju katli ]
+sweet = [ "gulab jamun", "motichur", "kaju katli"]
 sales = [ 23, 56,12]
 
 plt.plot(sweet , sales, marker ='o' , color = 'red' , linestyle='-')
