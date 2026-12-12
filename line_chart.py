@@ -10,5 +10,5 @@ plt.title("Sweet sales")
 plt.xlabel("sweets")
 plt.ylabel("sales of december")
 
-plt.grid(true)
+plt.grid(True)
 plt.show
