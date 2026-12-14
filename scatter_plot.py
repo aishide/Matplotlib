@@ -1,5 +1,7 @@
 #Scatter plot plotting code 
 
+#import libraryatplotlib
+pip install m
 import matplotlib.pyplot as plt 
 
 x = [34, 67, 54, 6 , 23]
