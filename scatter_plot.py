@@ -8,6 +8,7 @@ import matplotlib.pyplot as plt
 x = [34, 67, 54, 6 , 23]
 y = [ 76, 23, 56, 76, 4]
 
+#plot the scatterplot 
 plt.scatter(x, y , color='red', marker='^', s= 70, alpha=0.8)
 
 plt.label("Scatter plot plotting")
