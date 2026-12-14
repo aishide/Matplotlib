@@ -4,6 +4,7 @@
 pip install matplotlib
 import matplotlib.pyplot as plt 
 
+#data
 x = [34, 67, 54, 6 , 23]
 y = [ 76, 23, 56, 76, 4]
 
