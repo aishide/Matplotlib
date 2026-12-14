@@ -17,4 +17,5 @@ plt.xlabel("x axis")
 plt.ylabel(" y axis")
 plt.grid(True , linestye='--', alpha = 0.8)
 
+#Display the plot 
 plt.show()
