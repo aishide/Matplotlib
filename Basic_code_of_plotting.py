@@ -5,7 +5,8 @@ import matplotlib.pyplot as plt
 x = [2, 5, 4, 3, 9]
 y = [5, 2, 3, 8, 6]
 
-#Creating the plot 
+# Creating the plot 
+# Order doesnt matter in the parameters here 
 plt.plot(x, y, marker='o', color = 'blue', linestyle = '-')
 
 
