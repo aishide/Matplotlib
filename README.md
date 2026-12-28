@@ -1,24 +1,18 @@
 <div align="center">
 
-<img src="image_fce7dd.png" alt="Matplotlib Banner" width="750"/>
+<img src="image_fce7dd.png" alt="Matplotlib Logo" width="520" />
 
 ### **Visualization with Python**
 
-[![PyPI version](https://img.shields.io/pypi/v/matplotlib?color=11557c&style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/matplotlib/)
-[![Conda Version](https://img.shields.io/conda/vn/conda-forge/matplotlib?color=44A833&style=for-the-badge&logo=anaconda&logoColor=white)](https://anaconda.org/conda-forge/matplotlib)
-[![Python Versions](https://img.shields.io/pypi/pyversions/matplotlib?color=3776AB&style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-PSF--based-ff69b4?style=for-the-badge)](https://matplotlib.org/stable/users/project/license.html)
-[![Downloads](https://img.shields.io/pypi/dm/matplotlib?color=ff7f0e&style=for-the-badge)](https://pypistats.org/packages/matplotlib)
-[![NumFOCUS](https://img.shields.io/badge/NumFOCUS-Affiliated%20Project-00599C?style=for-the-badge&logo=numfocus&logoColor=white)](https://numfocus.org/)
+[![PyPI](https://img.shields.io/pypi/v/matplotlib?color=11557c&style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/matplotlib/)
+[![Python](https://img.shields.io/pypi/pyversions/matplotlib?color=2ca02c&style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/badge/License-PSF-ff7f0e?style=for-the-badge)](https://matplotlib.org/stable/users/project/license.html)
+[![NumFOCUS](https://img.shields.io/badge/Powered%20by-NumFOCUS-9467bd?style=for-the-badge)](https://numfocus.org/)
+[![Downloads](https://img.shields.io/pypi/dm/matplotlib?color=17becf&style=for-the-badge)](https://pypistats.org/packages/matplotlib)
 
-<p>
-  <a href="#-overview"><img src="https://img.shields.io/badge/Overview-1f77b4?style=flat-square" alt="Overview"></a>
-  <a href="#-key-features"><img src="https://img.shields.io/badge/Features-ff7f0e?style=flat-square" alt="Features"></a>
-  <a href="#-visual-showcase"><img src="https://img.shields.io/badge/Gallery-2ca02c?style=flat-square" alt="Gallery"></a>
-  <a href="#-installation"><img src="https://img.shields.io/badge/Install-d62728?style=flat-square" alt="Install"></a>
-  <a href="#-quick-start-interactive"><img src="https://img.shields.io/badge/Quick_Start-9467bd?style=flat-square" alt="Quick Start"></a>
-  <a href="#-community--support"><img src="https://img.shields.io/badge/Community-17becf?style=flat-square" alt="Community"></a>
-</p>
+<br />
+
+[🌟 Overview](#-overview) • [🚀 Key Features](#-key-features) • [🎨 Visual Showcase](#-visual-showcase) • [📦 Installation](#-installation) • [⚡ Quick Start](#-quick-start-interactive) • [📚 Docs](#-documentation--resources) • [🤝 Community](#-community--support)
 
 </div>
 
@@ -43,13 +37,9 @@
 
 > **Matplotlib** makes **easy things easy** and **hard things possible**. Whether you are a scientist publishing a paper, a data analyst exploring a dataset, or a developer building an interactive dashboard, Matplotlib provides the tools to turn data into clear, compelling, publication-quality visuals.
 
-![Matplotlib divider](https://img.shields.io/badge/%E2%9C%A8_Explore_the_Ecosystem-%231f77b4?style=for-the-badge)
-
 ---
 
 ## 🚀 Key Features
-
-<div align="center">
 
 | 🎨 **Publication-Quality** | 🕹️ **Interactive Figures** |
 | :--- | :--- |
@@ -57,29 +47,35 @@
 | **🧩 Rich Plot Library** | **🔧 Deeply Customizable** |
 | Create line plots, scatter plots, bar charts, histograms, heatmaps, contours, and **3D visualizations**. | Fine-tune every visual element—ticks, spines, colormaps, annotations, and multi-panel grid layouts. |
 
-</div>
-
 ---
 
 ## 🎨 Visual Showcase
 
 Explore just a fraction of what you can build—click any colorful card below to jump straight to its official gallery examples:
 
-<div align="center">
-
 | 📈 **Lines, Bars & Markers** | 🫧 **Statistical Distributions** | 🌐 **3D Plotting** |
 | :---: | :---: | :---: |
-| ![Lines Badge](https://img.shields.io/badge/Explore-Lines_%26_Bars-1f77b4?style=for-the-badge&logo=plotly&logoColor=white) | ![Stats Badge](https://img.shields.io/badge/Explore-Statistics-ff7f0e?style=for-the-badge&logo=chartdotjs&logoColor=white) | ![3D Badge](https://img.shields.io/badge/Explore-3D_Plots-2ca02c?style=for-the-badge&logo=blender&logoColor=white) |
+| <a href="https://matplotlib.org/stable/gallery/lines_bars_and_markers/index.html"><img src="https://matplotlib.org/stable/_images/sphx_glr_simple_plot_thumb.png" width="240" alt="Lines, Bars & Markers"/></a> | <a href="https://matplotlib.org/stable/gallery/statistics/index.html"><img src="https://matplotlib.org/stable/_images/sphx_glr_violinplot_thumb.png" width="240" alt="Statistical Distributions"/></a> | <a href="https://matplotlib.org/stable/gallery/mplot3d/index.html"><img src="https://matplotlib.org/stable/_images/sphx_glr_surface3d_thumb.png" width="240" alt="3D Plotting"/></a> |
 | Classic curves, grouped bars, error bars & stem plots | Violin plots, box plots, histograms & hexbin maps | Surfaces, wireframes, 3D scatter & volumetric data |
 | [**View Examples →**](https://matplotlib.org/stable/gallery/lines_bars_and_markers/index.html) | [**View Examples →**](https://matplotlib.org/stable/gallery/statistics/index.html) | [**View Examples →**](https://matplotlib.org/stable/gallery/mplot3d/index.html) |
 
-</div>
+| 🗺️ **Images & Heatmaps** | 🔷 **Shapes & Collections** | ✨ **Animations & Subplots** |
+| :---: | :---: | :---: |
+| <a href="https://matplotlib.org/stable/gallery/images_contours_and_fields/index.html"><img src="https://matplotlib.org/stable/_images/sphx_glr_image_annotated_heatmap_thumb.png" width="240" alt="Images & Heatmaps"/></a> | <a href="https://matplotlib.org/stable/gallery/shapes_and_collections/index.html"><img src="https://matplotlib.org/stable/_images/sphx_glr_scatter_star_poly_thumb.png" width="240" alt="Shapes & Collections"/></a> | <a href="https://matplotlib.org/stable/gallery/animation/index.html"><img src="https://matplotlib.org/stable/_images/sphx_glr_subplots_demo_thumb.png" width="240" alt="Subplots & Layouts"/></a> |
+| Annotated heatmaps, contours & vector fields | Polygons, patches, scatter styles & artists | Multi-panel layouts, animations & custom grids |
+| [**View Examples →**](https://matplotlib.org/stable/gallery/images_contours_and_fields/index.html) | [**View Examples →**](https://matplotlib.org/stable/gallery/shapes_and_collections/index.html) | [**View Examples →**](https://matplotlib.org/stable/gallery/animation/index.html) |
 
 ---
 
 ## 📦 Installation
 
-Matplotlib is supported on **Windows** ![Windows](https://img.shields.io/badge/-0078D6?style=flat-square&logo=windows&logoColor=white), **macOS** ![macOS](https://img.shields.io/badge/-000000?style=flat-square&logo=apple&logoColor=white), and **Linux** ![Linux](https://img.shields.io/badge/-FCC624?style=flat-square&logo=linux&logoColor=black). Install it using your preferred package manager:
+Matplotlib is supported on:
+
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+Install it using your preferred package manager:
 
 ### 🐍 Using `pip` (Recommended)
 
@@ -93,18 +89,13 @@ pip install matplotlib
 conda install -c conda-forge matplotlib
 ```
 
-<details>
-<summary><b>🛠️ Install from source (for contributors & nightly builds)</b></summary>
-
-<br>
+### 🛠️ Install from Source (Development)
 
 ```bash
 git clone https://github.com/matplotlib/matplotlib.git
 cd matplotlib
 pip install --no-build-isolation --editable .[dev]
 ```
-
-</details>
 
 > 💡 **Tip:** For troubleshooting and system-specific dependencies, refer to the [official installation guide](https://matplotlib.org/stable/users/installing/index.html).
 
@@ -114,10 +105,8 @@ pip install --no-build-isolation --editable .[dev]
 
 Click the colorful dropdowns below to reveal copy-paste ready Python snippets!
 
-<details open>
-<summary><b>🔵 1. Classic Styled Sine Wave</b></summary>
-
-<br>
+<details>
+<summary><b>🔵 Example 1: Styled Sine Wave (Click to expand)</b></summary>
 
 ```python
 import matplotlib.pyplot as plt
@@ -147,10 +136,10 @@ plt.show()
 
 </details>
 
-<details>
-<summary><b>🟠 2. Multi-Panel Subplots (Scatter & Histogram)</b></summary>
+<br />
 
-<br>
+<details>
+<summary><b>🟠 Example 2: Side-by-Side Scatter & Histogram (Click to expand)</b></summary>
 
 ```python
 import matplotlib.pyplot as plt
@@ -179,10 +168,10 @@ plt.show()
 
 | Resource | Badge | Description |
 | :--- | :---: | :--- |
-| [**📖 User Guide**](https://matplotlib.org/stable/users/index.html) | ![Docs](https://img.shields.io/badge/Docs-Read-1f77b4?style=flat-square) | Comprehensive documentation covering core concepts and APIs. |
-| [**🖼️ Example Gallery**](https://matplotlib.org/stable/gallery/index.html) | ![Gallery](https://img.shields.io/badge/Gallery-Explore-ff7f0e?style=flat-square) | Hundreds of ready-to-run visual examples with source code. |
-| [**🎓 Tutorials**](https://matplotlib.org/stable/tutorials/index.html) | ![Tutorials](https://img.shields.io/badge/Learn-Start-2ca02c?style=flat-square) | Step-by-step guides for beginners and advanced users alike. |
-| [**📑 Cheat Sheets**](https://matplotlib.org/cheatsheets/) | ![Cheat Sheets](https://img.shields.io/badge/PDF-Download-9467bd?style=flat-square) | Printable PDF quick-reference guides for layouts, colormaps, and syntax. |
+| [**📖 User Guide**](https://matplotlib.org/stable/users/index.html) | [![Docs](https://img.shields.io/badge/Docs-Read%20Now-1f77b4?style=flat-square)](https://matplotlib.org/stable/users/index.html) | Comprehensive documentation covering core concepts and APIs. |
+| [**🖼️ Example Gallery**](https://matplotlib.org/stable/gallery/index.html) | [![Gallery](https://img.shields.io/badge/Gallery-Explore-ff7f0e?style=flat-square)](https://matplotlib.org/stable/gallery/index.html) | Hundreds of ready-to-run visual examples with source code. |
+| [**🎓 Tutorials**](https://matplotlib.org/stable/tutorials/index.html) | [![Tutorials](https://img.shields.io/badge/Tutorials-Learn-2ca02c?style=flat-square)](https://matplotlib.org/stable/tutorials/index.html) | Step-by-step guides for beginners and advanced users alike. |
+| [**📑 Cheat Sheets**](https://matplotlib.org/cheatsheets/) | [![Cheat Sheets](https://img.shields.io/badge/PDF-Download-9467bd?style=flat-square)](https://matplotlib.org/cheatsheets/) | Printable PDF quick-reference guides for layouts, colormaps, and syntax. |
 
 ---
 
@@ -190,12 +179,10 @@ plt.show()
 
 Need help or want to get involved?
 
-<p align="center">
-  <a href="https://discourse.matplotlib.org/"><img src="https://img.shields.io/badge/Discourse-Forum-2ca02c?style=for-the-badge&logo=discourse&logoColor=white" alt="Discourse"></a>
-  <a href="https://github.com/matplotlib/matplotlib/issues"><img src="https://img.shields.io/badge/GitHub-Issues-d62728?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Issues"></a>
-  <a href="https://gitter.im/matplotlib/matplotlib"><img src="https://img.shields.io/badge/Gitter-Chat-9467bd?style=for-the-badge&logo=gitter&logoColor=white" alt="Gitter"></a>
-  <a href="https://matplotlib.org/stable/devel/code_of_conduct.html"><img src="https://img.shields.io/badge/Code_of_Conduct-Be_Kind-e377c2?style=for-the-badge" alt="Code of Conduct"></a>
-</p>
+[![Discourse](https://img.shields.io/badge/Discourse-Forum-11557c?style=for-the-badge&logo=discourse&logoColor=white)](https://discourse.matplotlib.org/)
+[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-d62728?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matplotlib/matplotlib/issues)
+[![Gitter](https://img.shields.io/badge/Gitter-Chat-17becf?style=for-the-badge&logo=gitter&logoColor=white)](https://gitter.im/matplotlib/matplotlib)
+[![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-Questions-ff7f0e?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/questions/tagged/matplotlib)
 
 ---
 
@@ -214,11 +201,6 @@ Matplotlib is a community-driven, open-source project supported by **NumFOCUS**.
 
 If Matplotlib contributes to a project that leads to a scientific publication, please acknowledge this work by citing the paper below:
 
-<details>
-<summary><b>📑 Click to expand BibTeX citation</b></summary>
-
-<br>
-
 ```bibtex
 @Article{Hunter:2007,
   Author    = {Hunter, J. D.},
@@ -236,17 +218,15 @@ If Matplotlib contributes to a project that leads to a scientific publication, p
 }
 ```
 
-</details>
-
 ---
 
 ## ⚖️ License
 
-<div align="center">
-
 Matplotlib is released under a [**PSF-based license**](https://matplotlib.org/stable/users/project/license.html).
 
-![Made with Python](https://img.shields.io/badge/Made%20with-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Open Source Love](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-ff69b4?style=for-the-badge)
+<div align="center">
+
+[![Made with Python](https://img.shields.io/badge/Made%20with-Python-1f77b4?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9D%A4-e377c2?style=flat-square)](https://github.com/matplotlib/matplotlib)
 
 </div>
