@@ -13,11 +13,12 @@
 [![NumFOCUS](https://img.shields.io/badge/Powered%20by-NumFOCUS-9467bd?style=for-the-badge)](https://numfocus.org/)
 [![Downloads](https://img.shields.io/pypi/dm/matplotlib?color=17becf&style=for-the-badge)](https://pypistats.org/packages/matplotlib)
 
-<br />
 
-[🌟 Overview](#-overview) • [🚀 Key Features](#-key-features) • [🎨 Visual Showcase](#-visual-showcase) • [📦 Installation](#-installation) • [⚡ Quick Start](#-quick-start-interactive) • [📚 Docs](#-documentation--resources) • [🤝 Community](#-community--support)
 
-</div>
+
+
+
+
 
 ---
 
