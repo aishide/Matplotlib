@@ -3,7 +3,7 @@
 <a href="https://matplotlib.org/">
   <img src="https://matplotlib.org/stable/_images/sphx_glr_logos2_003.png" alt="Matplotlib Logo" width="420">
 </a>
-<img src="image_fce7dd.png" alt="Matplotlib Logo" width="520" />
+
 
 ### **Visualization with Python**
 
